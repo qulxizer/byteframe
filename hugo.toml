@@ -28,6 +28,9 @@ github = ""
     pageRef = '/tags'
     weight = 30
 
+[markup]
+  [markup.highlight]
+    style = 'pygments'
 [module]
   [module.hugoVersion]
     extended = false

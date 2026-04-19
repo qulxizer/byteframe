@@ -24,13 +24,19 @@ a:hover {
   text-decoration: underline;
 }
 
-pre, code {
+pre,
+code {
   background-color: var(--color-terminal-dim);
   color: var(--color-terminal-green);
   padding: 0.125rem 0.25rem;
 }
 
-h1, h2, h3, h4, h5, h6 {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
   color: white;
   font-weight: bold;
 }

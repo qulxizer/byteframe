@@ -31,24 +31,41 @@ a:hover {
   text-decoration: underline;
 }
 
-pre, code {
-  background-color: var(--color-terminal-dim);
+pre,
+code {
+  @apply overflow-x-auto;
+  background-color: var(black);
+  border: 1px solid var(--color-terminal-dim);
   color: var(--color-terminal-green);
   padding: 0.125rem 0.25rem;
   font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 }
 
-h1, h2, h3, h4, h5, h6 {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
   color: white;
   font-weight: bold;
   margin: 1rem 0;
 }
 
-h1 { font-size: 1.5rem; }
-h2 { font-size: 1.25rem; }
-h3 { font-size: 1.125rem; }
+h1 {
+  font-size: 1.5rem;
+}
 
-header, footer {
+h2 {
+  font-size: 1.25rem;
+}
+
+h3 {
+  font-size: 1.125rem;
+}
+
+header,
+footer {
   border-color: var(--color-terminal-dim);
   border-style: solid;
   border-width: 0;
@@ -76,7 +93,6 @@ main {
 article {
   border: 1px solid var(--color-terminal-dim);
   padding: 1rem;
-  margin-bottom: 1rem;
 }
 
 article:hover {
@@ -92,7 +108,8 @@ article:hover {
   margin: 1rem 0;
 }
 
-.prose ul, .prose ol {
+.prose ul,
+.prose ol {
   margin: 1rem 0;
   padding-left: 1.5rem;
 }
