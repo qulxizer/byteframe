@@ -1,6 +1,16 @@
-baseURL = 'https://example.org/'
+# baseURL = 'https://example.org/'
 locale = 'en-US'
-title = 'My New Hugo Project'
+title = 'EEE Projects'
+
+[params]
+description = "EEE Student Blog - Projects"
+
+[params.theme]
+accent = "#00ff00"
+
+[params.author]
+name = "Student"
+github = ""
 
 [menus]
   [[menus.main]]
@@ -9,8 +19,8 @@ title = 'My New Hugo Project'
     weight = 10
 
   [[menus.main]]
-    name = 'Posts'
-    pageRef = '/posts'
+    name = 'Projects'
+    pageRef = '/projects'
     weight = 20
 
   [[menus.main]]
@@ -21,4 +31,4 @@ title = 'My New Hugo Project'
 [module]
   [module.hugoVersion]
     extended = false
-    min = '0.146.0'
+    min = '0.123.0'

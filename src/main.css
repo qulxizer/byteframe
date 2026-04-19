@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme {
+  --color-terminal-bg: #0a0a0a;
+  --color-terminal-green: #00ff00;
+  --color-terminal-dim: #333333;
+}
+
+html {
+  background-color: var(--color-terminal-bg);
+  color: #d4d4d4;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+body {
+  min-height: 100vh;
+}
+
+a {
+  color: var(--color-terminal-green);
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+pre, code {
+  background-color: var(--color-terminal-dim);
+  color: var(--color-terminal-green);
+  padding: 0.125rem 0.25rem;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: white;
+  font-weight: bold;
+}

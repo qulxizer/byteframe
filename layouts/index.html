@@ -1,0 +1,27 @@
+{{ define "main" }}
+<h1 class="text-xl text-[#00ff00] mb-6">~/home</h1>
+
+<div class="border border-[#333] p-4 mb-6">
+  <p class="text-gray-400">
+    <span class="text-[#00ff00]">$</span> whoami<br>
+    EEE student. Embedded systems. C. Low-level.
+  </p>
+</div>
+
+<h2 class="text-lg text-white mb-4">~/recent_projects</h2>
+
+<div class="space-y-4">
+  {{ range first 5 (where .Site.RegularPages "Section" "projects") }}
+  <article class="border border-[#333] p-4 hover:border-[#00ff00] transition-colors">
+    <a href="{{ .Permalink }}">
+      <h3 class="text-[#00ff00]">{{ .Title }}</h3>
+      <p class="text-gray-500 text-sm">{{ .Date.Format "2006-01-02" }}</p>
+    </a>
+  </article>
+  {{ end }}
+</div>
+
+<p class="text-gray-500 text-sm mt-6">
+  <a href="{{ "projects" | relURL }}" class="text-[#00ff00] hover:underline">[view all projects]</a>
+</p>
+{{ end }}
