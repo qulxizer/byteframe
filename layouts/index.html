@@ -4,7 +4,7 @@
 <div class="border border-[#333] p-4 mb-6">
   <p class="text-gray-400">
     <span class="text-[#00ff00]">$</span> whoami<br>
-    EEE student. Embedded systems. C. Low-level.
+    {{ .Description | default .Site.Params.description }}
   </p>
 </div>
 
